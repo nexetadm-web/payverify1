@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Payment | Student Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container fade-in">
+        <header class="form-header">
+            <h1>Payment Verification</h1>
+            <p>Submit your transaction details below for auto-verification.</p>
+        </header>
+        
+        <form id="paymentForm" class="payment-form">
+            <div class="form-group grid-2">
+                <div>
+                    <label for="studentName">Full Name</label>
+                    <input type="text" id="studentName" name="studentName" required placeholder="John Doe">
+                </div>
+                <div>
+                    <label for="studentId">Student ID / Roll No</label>
+                    <input type="text" id="studentId" name="studentId" required placeholder="e.g. FA23-BCS-000">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="course">Course / Department</label>
+                <input type="text" id="course" name="course" required placeholder="e.g. Computer Science">
+            </div>
+
+            <div class="form-group grid-2">
+                <div>
+                    <label for="amount">Amount Paid (Rs.)</label>
+                    <input type="number" id="amount" name="amount" required placeholder="5000">
+                </div>
+                <div>
+                    <label for="paymentMethod">Payment Method</label>
+                    <select id="paymentMethod" name="paymentMethod" required>
+                        <option value="" disabled selected>Select method...</option>
+                        <option value="Easypaisa">Easypaisa</option>
+                        <option value="JazzCash">JazzCash</option>
+                        <option value="Bank Transfer">Bank Transfer</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="transactionId">Transaction ID (TID) / Reference Number</label>
+                <input type="text" id="transactionId" name="transactionId" required placeholder="e.g. 02145879654">
+                <span class="hint">Please enter the exact TID received via SMS or app to ensure automatic verification.</span>
+            </div>
+
+            <div class="form-group file-upload">
+                <label for="screenshot">Upload Screenshot (Optional)</label>
+                <div class="upload-area" id="uploadArea">
+                    <span id="uploadText">Click or drag image here to upload</span>
+                    <img id="imagePreview" src="" alt="Preview" style="display: none; max-width: 100%; border-radius: 8px; margin-top: 10px;">
+                    <input type="file" id="screenshot" name="screenshot" accept="image/*" style="opacity: 0; position: absolute; top:0; left: 0; width: 100%; height: 100%; cursor: pointer;">
+                </div>
+            </div>
+
+            <button type="submit" class="btn-primary" id="submitBtn">
+                <span>Submit Payment Details</span>
+                <div class="loader" id="submitLoader" style="display: none;"></div>
+            </button>
+        </form>
+
+        <div id="responseMessage" class="response-message" style="display: none;"></div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
