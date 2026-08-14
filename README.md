@@ -2,6 +2,14 @@
 
 A web-based student payment verification system designed to streamline the submission, management and verification of student fee payments across multiple payment channels.
 
+## 📸 Screenshots
+
+### Payverify1
+![payverify1](payverify1.png)
+
+### Payverify2
+![payverify2](payverify2.png)
+
 ## Project Overview
 
 The Student Payment Verification System is a practical web application designed to help educational organizations manage student payment submissions in a centralized environment.
